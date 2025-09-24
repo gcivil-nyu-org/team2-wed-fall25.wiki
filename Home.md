@@ -4,8 +4,25 @@ Here is our context diagram-
 
 <img width="614" height="1195" alt="Aceprep context diagram " src="https://github.com/user-attachments/assets/2d7b9c06-ba5a-44ec-ba30-5b67c006b685" />
 
+What this shows: How our three personas (Student, Moderator, Administrator) interact with CampusNest across the major epics.
 
-Here is our Activity Diagram for Aceprep: 
+Actors: Student, Moderator, Administrator
+Inside the system (epics):
+
+Student: Account Registration & Management; Housing — CRUD & Browse; Marketplace — CRUD & Browse; Rate & Review Users; In-app Messaging; Reports & Flags.
+
+Admin/Moderator: User Management; User Authentication (.edu verification); Moderate Posts; Moderate Users.
+
+Key takeaways
+
+All student flows route through safe messaging and reporting to maintain trust.
+
+Moderation is a closed loop: reports → review → action → reporter notified → audit trail.
+
+Admin manages institution allowlist and privilege controls; mods handle day-to-day content hygiene. 
+
+
+### Here is our Activity Diagram for Aceprep: 
 
 1. Registration & Onboarding:
 
