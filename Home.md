@@ -4,22 +4,6 @@
 
 <img width="614" height="1195" alt="Aceprep context diagram " src="https://github.com/user-attachments/assets/2d7b9c06-ba5a-44ec-ba30-5b67c006b685" />
 
-What this shows: How our three personas (Student, Moderator, Administrator) interact with CampusNest across the major epics.
-
-Actors: Student, Moderator, Administrator
-Inside the system (epics):
-
-Student: Account Registration & Management; Housing — CRUD & Browse; Marketplace — CRUD & Browse; Rate & Review Users; In-app Messaging; Reports & Flags.
-
-Admin/Moderator: User Management; User Authentication (.edu verification); Moderate Posts; Moderate Users.
-
-Key takeaways
-
-All student flows route through safe messaging and reporting to maintain trust.
-
-Moderation is a closed loop: reports → review → action → reporter notified → audit trail.
-
-Admin manages institution allowlist and privilege controls; mods handle day-to-day content hygiene. 
 
 
 ### Here is our Activity Diagram for Aceprep: 
@@ -27,10 +11,6 @@ Admin manages institution allowlist and privilege controls; mods handle day-to-d
 ## 1. Registration & Onboarding:
 
 <img width="715" height="1268" alt="AcePrep_Activity_Registration (1)" src="https://github.com/user-attachments/assets/9b81b0e7-14f3-4601-bac7-c4304d3e8ca0" />
-
-### 2. Admin Activity Diagram: 
-
-<img width="1330" height="1597" alt="AcePrep_Activity_Admin (1)" src="https://github.com/user-attachments/assets/13feef48-c0f8-4e48-8877-c7546f6bd5f0" />
 
 User Personas
 SWE-NG (Software Engineer New Grad)  SWE-NGs are recent graduates pursuing software engineering roles. They may have strong academic knowledge but limited real-world experience. Their main goal is to quickly bridge the gap between what they’ve learned in school and the specific requirements of companies they are applying to. They need tailored technical prep, practice with behavioral questions, and company-specific problem sets. They also want community support to learn strategies from peers.
