@@ -20,10 +20,12 @@
 # High Level Design
 
 ## 1. Registration & Login
-<img width="700" alt="Registration & Login" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Registration%20%26%20Login.png?raw=true" />
+<img width="574" height="355" alt="Registration   Login" src="https://github.com/user-attachments/assets/0adaf465-dc54-4fcb-bdeb-aac2e060ffdc" />
+
 
 ## 2. Resume Upload & Analysis
 <img width="700" alt="Resume Upload & Analysis" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Resume%20Upload%20%26%20Analysis.png?raw=true" />
+
 
 ## 3. Mock Interview (Text-Based)
 <img width="700" alt="Mock Interview (Text-Based)" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Mock%20Interview%20(Text-Based).png?raw=true" />
