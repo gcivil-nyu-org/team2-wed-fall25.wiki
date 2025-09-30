@@ -13,7 +13,7 @@
 <img width="759" height="472" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/d58bf8a5-5264-45a6-96eb-8dbf2242ceaf" />
 
 ## Deployment Diagram
-<img width="759" height="672" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
+<img width="2309" height="872" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
 
 ---
 
