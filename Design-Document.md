@@ -6,7 +6,7 @@
 ## Welcome to the team2-wed-fall25 wiki!
 
 ## Activity Diagram
-<img width="700" alt="Activity Diagram" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Activity%20Diagram.png?raw=true" />
+<img width="700" alt="Activity Diagram" src="https://raw.githubusercontent.com/PranavMotarwar/team2-wed-fall25/PranavMotarwar-patch-1/Activity%20Diagram.png" />
 
 ## Sequence Diagram
 <img width="700" alt="Sequence Diagram" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Sequence%20Diagram.png?raw=true" />
