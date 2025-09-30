@@ -13,7 +13,7 @@
 <img width="759" height="472" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/d58bf8a5-5264-45a6-96eb-8dbf2242ceaf" />
 
 ## Deployment Diagram
-<img width="2569" height="1192" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
+<img width="759" height="472" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
 
 ---
 
@@ -24,11 +24,12 @@
 
 
 ## 2. Resume Upload & Analysis
-<img width="700" alt="Resume Upload & Analysis" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Resume%20Upload%20%26%20Analysis.png?raw=true" />
+<img width="529" height="385" alt="Resume Upload   Analysis" src="https://github.com/user-attachments/assets/57a433a6-c056-40c6-ae1f-14eaf0092eb6" />
+
 
 
 ## 3. Mock Interview (Text-Based)
-<img width="700" alt="Mock Interview (Text-Based)" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Mock%20Interview%20(Text-Based).png?raw=true" />
+<img width="685" height="501" alt="Mock Interview (Text-Based)" src="https://github.com/user-attachments/assets/bfa4467d-7b6f-435d-977c-7ff2ec76a212" />
 
 ## 4. Collaboration Forum
 
