@@ -28,7 +28,9 @@
 <img width="700" alt="Mock Interview (Text-Based)" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Mock%20Interview%20(Text-Based).png?raw=true" />
 
 ## 4. Collaboration Forum
-<img width="700" alt="Collaboration Forum" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Collaboration%20Forum.png?raw=true" />
+
+<img width="590" height="414" alt="Collaboration Forum" src="https://github.com/user-attachments/assets/73189ddf-faa3-4c41-8cd7-90f069bce4c5" />
+
 
 ## 5. Admin Moderation
 <img width="700" alt="Admin Moderation" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Admin%20Moderation.png?raw=true" />
