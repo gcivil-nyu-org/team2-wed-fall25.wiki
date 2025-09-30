@@ -13,7 +13,7 @@
 <img width="759" height="472" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/d58bf8a5-5264-45a6-96eb-8dbf2242ceaf" />
 
 ## Deployment Diagram
-<img width="759" height="472" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
+<img width="759" height="672" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
 
 ---
 
@@ -37,4 +37,4 @@
 
 
 ## 5. Admin Moderation
-<img width="700" alt="Admin Moderation" src="https://github.com/PranavMotarwar/team2-wed-fall25/blob/PranavMotarwar-patch-1/Admin%20Moderation.png?raw=true" />
+<img width="789" height="472" alt="Admin Moderation" src="https://github.com/user-attachments/assets/33ce9eb6-92c7-416c-a32f-f73d705c85c9" />
