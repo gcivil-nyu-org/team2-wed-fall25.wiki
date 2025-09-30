@@ -5,36 +5,6 @@
 
 ## Welcome to the team2-wed-fall25 wiki!
 
-## Activity Diagram
-<img width="395" height="783" alt="Activity Modified" src="https://github.com/user-attachments/assets/990db1fc-0d79-4738-8e74-061f6c0160ee" />
+Link:
 
-
-## Sequence Diagram
-<img width="759" height="472" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/d58bf8a5-5264-45a6-96eb-8dbf2242ceaf" />
-
-## Deployment Diagram
-<img width="1509" height="602" alt="download (1)" src="https://github.com/user-attachments/assets/9580c8e0-3b48-46a2-b7d4-3c02df7c4ffe" />
-
----
-
-# High Level Design
-
-## 1. Registration & Login
-<img width="574" height="355" alt="Registration   Login" src="https://github.com/user-attachments/assets/0adaf465-dc54-4fcb-bdeb-aac2e060ffdc" />
-
-
-## 2. Resume Upload & Analysis
-<img width="529" height="385" alt="Resume Upload   Analysis" src="https://github.com/user-attachments/assets/57a433a6-c056-40c6-ae1f-14eaf0092eb6" />
-
-
-
-## 3. Mock Interview (Text-Based)
-<img width="685" height="501" alt="Mock Interview (Text-Based)" src="https://github.com/user-attachments/assets/bfa4467d-7b6f-435d-977c-7ff2ec76a212" />
-
-## 4. Collaboration Forum
-
-<img width="590" height="414" alt="Collaboration Forum" src="https://github.com/user-attachments/assets/73189ddf-faa3-4c41-8cd7-90f069bce4c5" />
-
-
-## 5. Admin Moderation
-<img width="789" height="472" alt="Admin Moderation" src="https://github.com/user-attachments/assets/33ce9eb6-92c7-416c-a32f-f73d705c85c9" />
+https://docs.google.com/document/d/1hGbPjvCKMuiJwIEkF7gajNDIMbb3ogMruYR7L1KQDpo/edit?usp=sharing
